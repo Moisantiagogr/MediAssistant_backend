@@ -1,0 +1,15 @@
+logs/
+npm-debug.log*
+
+.expo/
+.env
+.env.local
+node_modules/
+.vscode/
+.DS_Store
+*.txt
+*.log
+
+serviceAccountKey.json
+
+
